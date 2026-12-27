@@ -26,7 +26,7 @@ A bilingual, installable PWA for daily activity tracking, goal progress, focus s
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img alt="Installable PWA" src="https://img.shields.io/badge/PWA-Installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
   <img alt="122 Automated Tests" src="https://img.shields.io/badge/Automated%20Tests-122%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
-  <a href="https://github.com/FatemeHamdavi2001/PersonalProgressTracker"><img alt="Public Source" src="https://img.shields.io/badge/Source-Public-6e7781?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img alt="Private Source" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 <p>
@@ -43,7 +43,7 @@ A bilingual, installable PWA for daily activity tracking, goal progress, focus s
 
 **Personal Progress Tracker** (titled **You Can Do it** inside the app) is a bilingual, installable progressive web app that turns daily effort into a clear and calm record. It brings activity logging, goal progress, a 112-day consistency heatmap, streaks and XP, a fullscreen Focus Room, a magazine-style Weekly Edition, and a shareable progress card into one refined workspace. Four hand-crafted themes and a bespoke basalt and brushed gold compass identity give the product an editorial character that feels personal rather than generic.
 
-The live product runs at [personal-progress-tracker-nu.vercel.app](https://personal-progress-tracker-nu.vercel.app/), and the public source lives at [FatemeHamdavi2001/PersonalProgressTracker](https://github.com/FatemeHamdavi2001/PersonalProgressTracker). This repository is the bilingual showcase of the finished product: interface, design language, capabilities, and engineering discipline.
+The live product runs at [personal-progress-tracker-nu.vercel.app](https://personal-progress-tracker-nu.vercel.app/). Source: private repository (source code kept private). This repository is the bilingual showcase of the finished product: interface, design language, capabilities, and engineering discipline.
 
 ---
 
@@ -181,4 +181,4 @@ Built by **Fateme Hamdavi**, Computer Science student at Malayer University · G
 
 ---
 
-> **Note:** This repository is the bilingual showcase of the live product. Source code lives at [FatemeHamdavi2001/PersonalProgressTracker](https://github.com/FatemeHamdavi2001/PersonalProgressTracker), and no configuration, credentials, or private data are published here.
+> **Note:** This repository is the bilingual showcase of the live product. Source code lives in a private repository (source code kept private), and no configuration, credentials, or private data are published here.

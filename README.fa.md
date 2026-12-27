@@ -26,7 +26,7 @@
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img alt="PWA قابل نصب" src="https://img.shields.io/badge/PWA-Installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
   <img alt="۱۲۲ آزمون خودکار" src="https://img.shields.io/badge/Automated%20Tests-122%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
-  <a href="https://github.com/FatemeHamdavi2001/PersonalProgressTracker"><img alt="منبع عمومی" src="https://img.shields.io/badge/Source-Public-6e7781?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img alt="منبع خصوصی" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 <p>
@@ -45,7 +45,7 @@
 
 **پرسنال پروگرس ترکر** (با عنوان **You Can Do it** در خود برنامه) یک اپلیکیشن وب نصب‌شدنی دوزبانه است که تلاش روزانه را به دفتری روشن و آرام تبدیل می‌کند. ثبت فعالیت، پیشرفت هدف‌ها، نقشه پیوستگی ۱۱۲ روزه، استمرار و XP، اتاق تمرکز تمام‌صفحه، مرور هفتگی مجله‌ای و کارت پیشرفت قابل اشتراک‌گذاری را در یک فضای کاری یکپارچه و شیک کنار هم می‌آورد. چهار تم دست‌ساز و هویت قطب‌نمای سنگ بازالت و طلای برس‌خورده به محصول شخصیتی تحریریه‌ای می‌دهد که شخصی و خاص حس می‌شود، نه کلیشه‌ای.
 
-نسخه زنده در [personal-progress-tracker-nu.vercel.app](https://personal-progress-tracker-nu.vercel.app/) اجرا می‌شود و کد منبع عمومی در [FatemeHamdavi2001/PersonalProgressTracker](https://github.com/FatemeHamdavi2001/PersonalProgressTracker) قرار دارد. این مخزن ویترین دوزبانه محصول نهایی است: رابط، زبان طراحی، قابلیت‌ها و نظم مهندسی.
+نسخه زنده در [personal-progress-tracker-nu.vercel.app](https://personal-progress-tracker-nu.vercel.app/) اجرا می‌شود. منبع: مخزن خصوصی (سورس‌کد به‌صورت خصوصی نگهداری می‌شود). این مخزن ویترین دوزبانه محصول نهایی است: رابط، زبان طراحی، قابلیت‌ها و نظم مهندسی.
 
 ---
 
@@ -183,6 +183,6 @@ flowchart LR
 
 ---
 
-> **یادداشت:** این مخزن ویترین دوزبانه محصول زنده است. کد منبع در [FatemeHamdavi2001/PersonalProgressTracker](https://github.com/FatemeHamdavi2001/PersonalProgressTracker) قرار دارد و هیچ پیکربندی، اعتبارنامه یا داده خصوصی اینجا منتشر نشده است.
+> **یادداشت:** این مخزن ویترین دوزبانه محصول زنده است. کد منبع در مخزن خصوصی (سورس‌کد به‌صورت خصوصی نگهداری می‌شود) قرار دارد و هیچ پیکربندی، اعتبارنامه یا داده خصوصی اینجا منتشر نشده است.
 
 </div>
