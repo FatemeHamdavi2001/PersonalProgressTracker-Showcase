@@ -26,7 +26,7 @@ A bilingual, installable PWA for daily activity tracking, goal progress, daily r
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img alt="Firebase Auth and Firestore" src="https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=181512" />
   <img alt="Installable PWA" src="https://img.shields.io/badge/PWA-Installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
-  <img alt="233 of 233 automated tests passing" src="https://img.shields.io/badge/Automated%20Tests-233%20of%20233%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
+  <img alt="302 of 302 automated tests passing" src="https://img.shields.io/badge/Automated%20Tests-302%20of%20302%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
   <img alt="Private Source" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
@@ -42,11 +42,61 @@ A bilingual, installable PWA for daily activity tracking, goal progress, daily r
 
 ## Overview
 
-**Personal Progress Tracker** (titled **You Can Do it** inside the app) is a bilingual, installable progressive web app that turns daily effort into a clear and calm record. The December 2026 release rebuilds the workspace as a seven-part multi-view studio inspired by the calm craft of Things 3, Linear, Amie, and Sunsama: Today, Overview, Streaks & Badges, Goals, Activities, Insights, and the fullscreen Focus Room. Each view opens on its own, so nothing important is buried under an endless scroll.
+**Personal Progress Tracker** (titled **You Can Do it** inside the app) is a bilingual, installable progressive web app that turns daily effort into a clear and calm record. The December 2026 release rebuilds the workspace as a seven-part multi-view studio inspired by the calm craft of Things 3, Linear, Amie, and Sunsama: Today, Overview, Streaks & Badges, Goals, Activities, Insights, and the fullscreen Focus Room. Each view opens on its own, so nothing important is buried under an endless scroll. The latest release adds Personal Challenges with PNG share cards, calm Rest Days inside the consistency heatmap, an hourly timeboxing grid, local-first daily ritual sync with JSON backup and restore, an unscheduled task inbox with one-tap Focus Now, and a mobile heatmap polish pass.
 
 A Daily Ritual anchors the day with Plan Today and Daily Shutdown, including one-tap rollover of unfinished priorities to tomorrow. Goals and priorities display circular progress rings, and the Goals view pairs them with a deadline calendar. A floating Quick Add button opens an instant composer, Linear-style keyboard shortcuts cover the whole workspace, seamless frameless empty states keep quiet days beautiful, and a subtle architectural grid with paper grain adds depth without noise. Four signature editorial themes and a bespoke basalt and brushed gold compass identity give the product an editorial character that feels personal rather than generic.
 
 The live product runs at [personal-progress-tracker-nu.vercel.app](https://personal-progress-tracker-nu.vercel.app/). Source: private repository (source code kept private). This repository is the bilingual showcase of the finished product: interface, design language, capabilities, and engineering discipline.
+
+---
+
+## New in the Latest Release
+
+The latest release (`c9bc46c`) brings a complete personal challenge system, calm rest days that protect a streak, an hourly timeboxing grid, local-first daily ritual sync with JSON backup and restore, an unscheduled task inbox with one-tap Focus Now, and a mobile heatmap polish pass. The automated suite now stands at 302 of 302 passing tests.
+
+<table align="center">
+  <tr>
+    <td colspan="2" align="center"><img src="assets/screenshots/today-timebox.webp" alt="Today view with the hourly timeboxing grid from 06:00 to 23:00 and a live current time line" width="820" /><br/><sub><b>Hourly timeboxing grid</b> · 06:00 to 23:00 blocks with a live current time line</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/challenges-widget.webp" alt="Personal Challenges panel with three quick start templates, a custom challenge creator and progress rings" width="410" /><br/><sub><b>Personal Challenges</b> · 7, 14 and 21 day templates, custom creator and progress rings</sub></td>
+    <td align="center"><img src="assets/screenshots/inbox-focus-now.webp" alt="Unscheduled task inbox with one-tap Focus Now and schedule buttons" width="410" /><br/><sub><b>Unscheduled Tasks Inbox</b> · one-tap Focus Now and schedule</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/profile-backup.webp" alt="JSON backup and restore tab inside the Profile panel" width="410" /><br/><sub><b>JSON Backup and Restore</b> · profile tab with preview before restore</sub></td>
+    <td align="center"><img src="assets/screenshots/challenge-share-card.webp" alt="Challenge PNG share card at 1080 by 1350 drawn with Canvas 2D" width="230" /><br/><sub><b>Challenge share card</b> · 1080 × 1350 PNG with four palettes and RTL or LTR layout</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/mobile-heatmap-rest-day.webp" alt="Mobile consistency heatmap with centered grid, a calm rest day marker and stacked stat cards" width="190" /><br/><sub><b>Rest days and mobile heatmap</b> · calm rest days with stacked stat cards</sub></td>
+    <td align="center"><img src="assets/screenshots/mobile-challenges-english.webp" alt="Personal Challenges in English on a mobile screen" width="190" /><br/><sub><b>Challenges in English</b> · full LTR mobile parity</sub></td>
+  </tr>
+</table>
+
+### Personal Challenges, Rest Days and Timeboxing
+
+| Feature | Details |
+|---|---|
+| **Quick start templates** | Three one-tap challenge templates: a 7-day Daily 30 minute study or focus, a 14-day Plan the day and nightly shutdown, and a 21-day Build a daily habit |
+| **Custom challenges** | Create a challenge with its own title, short note, and 7, 14, or 21 day duration, up to 24 challenges in the list |
+| **Progress ring and day grid** | A circular progress ring, a live `x of y days` counter, and a clickable day grid for marking or unmarking each day inside the challenge window |
+| **Edit and delete** | Rename a challenge or update its note inline, and remove it with a calm confirmation step |
+| **Challenge PNG share card** | A pure Canvas 2D card at 1080 × 1350 with RTL and LTR layout, four theme palettes, progress ring, day grid, and one-tap PNG download |
+| **Rest days (streak freeze)** | Up to two calm rest days per month inside the consistency heatmap; a rest day preserves the active streak without inflating active days or XP, and a recent rest day can be removed |
+| **Hourly timeboxing grid** | An Amie-inspired day grid from 06:00 to 23:00 with a live current-time line, up to 12 blocks, 15, 30, 45, 60, or 90 minute durations, overlap protection, and optional links to priorities and goals |
+| **Mobile heatmap polish** | The 112-day grid stays dead-center on small screens, the gold Today ring is never clipped, and the stat cards stack vertically with full labels in both Persian and English |
+
+### Local-First Sync, JSON Backup and Unscheduled Inbox
+
+| Feature | Details |
+|---|---|
+| **Local-first daily ritual sync** | Daily rituals and timebox blocks save on the device first and sync to Firestore under an owner-only ruleset, where each person can read and write only their own dated documents |
+| **JSON backup and restore** | A Backup tab inside Profile exports the workspace as a versioned JSON file and restores it with a preview summary before anything changes |
+| **Backup coverage** | Goals, activities, categories, daily rituals, timebox blocks, inbox items, challenges, streak freezes, and settings; restore merges into the current account and leaves other accounts untouched |
+| **Backward compatibility** | Earlier backup files that predate inbox items, challenges, or rest days remain valid and restore cleanly |
+| **Private by design** | Backup files never include passwords, tokens, or API keys, and a calm note under the card states this plainly |
+| **Unscheduled task inbox** | A task inbox for things without a date: add a task with an estimated duration of 15, 30, 45, 60, or 90 minutes, up to 20 items |
+| **Focus Now** | One tap on Focus Now in the inbox, today's priorities, or a timebox block opens the Focus Room pre-filled with that task and its duration |
+| **Schedule from inbox** | Convert an inbox item into a timebox block at a chosen start hour and clear it from the inbox |
 
 ---
 
@@ -103,7 +153,12 @@ The live product runs at [personal-progress-tracker-nu.vercel.app](https://perso
 | **Installable PWA and Web Push** | Home screen install, service worker app shell, local timer alerts, and VAPID Web Push streak reminders |
 | **Native Mobile Shell** | One-row top bar, five-tab bottom navigation (Today, Focus, Tasks, Goals, Profile), and a grouped drawer for tools and themes |
 | **Bilingual and Zero-VPN** | Full Persian (RTL) and English (LTR) experience with Jalali dates, and a same-origin Firebase proxy that needs no VPN |
-| **Verified Reliability** | 233 of 233 automated unit tests passing across rituals, rings, shortcuts, quick add, auth privacy, admin quotas, gamification, localization, notifications, PWA, and security |
+| **Personal Challenges** | 7, 14 and 21 day challenges with three quick start templates, a custom challenge creator, progress rings, a clickable day grid, edit and delete, and a 1080 × 1350 PNG share card |
+| **Rest Days (Streak Freeze)** | Up to two calm rest days per month inside the consistency heatmap that preserve the active streak without inflating active days or XP |
+| **Hourly Timeboxing Grid** | A 06:00 to 23:00 day planner with a live current-time line, 15 to 90 minute blocks, and optional links to priorities and goals |
+| **Local-First Sync and JSON Backup** | Daily rituals and timebox blocks sync to owner-only Firestore documents, and a Profile backup tab exports or restores the full workspace as a versioned JSON file |
+| **Unscheduled Inbox and Focus Now** | A task inbox for unscheduled work with estimated durations, one-tap Focus Now into the Focus Room, and one-tap scheduling into the timebox grid |
+| **Verified Reliability** | 302 of 302 automated unit tests passing across challenges, rest days, timeboxing, inbox, backup and sync, rituals, rings, shortcuts, quick add, auth privacy, admin quotas, gamification, localization, notifications, PWA, and security |
 
 ---
 
@@ -111,9 +166,9 @@ The live product runs at [personal-progress-tracker-nu.vercel.app](https://perso
 
 | View | What it holds |
 |---|---|
-| **Today** | Editorial greeting, minutes today, current streak, level, the Daily Ritual bar, today's priorities with circular progress rings, quick actions, and the frameless empty state on quiet days |
+| **Today** | Editorial greeting, minutes today, current streak, level, the Daily Ritual bar, the hourly timeboxing grid with a live current-time line, the unscheduled task inbox with Focus Now, today's priorities with circular progress rings, quick actions, and the frameless empty state on quiet days |
 | **Overview** | A single calm progress summary that answers how the week and the month are going at a glance |
-| **Streaks & Badges** | The 112-day consistency heatmap, current and best streak, level progress ring, XP, and the eight-badge cabinet |
+| **Streaks & Badges** | The 112-day consistency heatmap with calm rest days, current and best streak, level progress ring, XP, the eight-badge cabinet, and the Personal Challenges panel with its day grid and PNG share card |
 | **Goals** | Filter tabs by time status and tier, a stats strip, the deadline calendar, goal cards with circular rings, progress totals, colors, categories, and subtasks |
 | **Activities** | Fast activity logging with duration, date, category, and goal link, the searchable history, and the daily checklist |
 | **Insights** | The magazine-style Weekly Edition with charts and a printable monthly PDF report, next to the Jalali monthly calendar |
@@ -187,9 +242,9 @@ The theme picker lives inside the Profile Appearance tab and applies instantly a
 | **Today** | Editorial greeting, minutes today, current streak, level and XP, the Daily Ritual bar, priorities with rings, quick actions, and the Quick Add button |
 | **Focus Room** | Fullscreen dial ring with calibrated tick marks, 15, 25, 45, or 60 minute sessions, optional session goal, and three offline ambient soundscapes with volume control |
 | **Weekly Edition** | Sessions, deep hours, goals touched, comparison with the previous week, weekly cadence bar chart, highlight of the week, personal note, summary copy, and monthly PDF |
-| **Shareable PNG Card** | Canvas 2D card at 1080 × 1350 with avatar, level title, streak, logged hours, earned badges, full heatmap, theme palettes, copyable caption, and PNG download |
+| **Shareable PNG Card** | Canvas 2D cards at 1080 × 1350 for the full profile and for any personal challenge, with RTL and LTR layout, four theme palettes, copyable caption where relevant, and PNG download |
 | **Command Palette** | `Ctrl+K` or `Cmd+K` fuzzy search across views and actions, ranked direct matches, arrow key navigation, and quick ways to start the Focus Room or export a card |
-| **Native Mobile Shell** | Single-row top bar, five-tab bottom navigation, grouped drawer, floating Quick Add button, and complete Persian and English localization with RTL and LTR support |
+| **Native Mobile Shell** | Single-row top bar, five-tab bottom navigation, grouped drawer, floating Quick Add button, a dead-center heatmap with an unclipped Today ring, stacked stat cards with zero truncation, and complete Persian and English localization with RTL and LTR support |
 | **Notifications** | Local browser alerts for Focus Room timer completion, real VAPID Web Push streak reminders, a daily scheduled delivery, and profile notification settings |
 | **Bilingual Calendar** | Persian Jalali calendar widgets, date picker, Tehran clock, monthly calendar, and English equivalents |
 | **Demo Mode** | One-click web demo isolated under local keys, with sample goals, activities, checklist items, streaks, and all four themes; never touches a real account |
@@ -247,7 +302,7 @@ Repeatable badges show a `×N` counter each time their milestone is earned again
 ```mermaid
 flowchart LR
     U["Browser or Installed PWA"] --> UI["React 19 Interface<br/>Multi-View Workspace, Ritual, Focus Room"]
-    UI --> CACHE["Offline Cache and Demo Data"]
+    UI --> CACHE["Local Cache, Demo Data and Local-First Sync"]
     UI --> SW["Service Worker<br/>app shell and notifications"]
     UI --> PROXY["Same-Origin Cloud Proxy<br/>auth and data sync"]
     PROXY --> DB[("Cloud Auth and Firestore")]
@@ -269,18 +324,18 @@ flowchart LR
 | **Auth and Data** | Firebase Authentication and Firestore with a local cache |
 | **PWA and Push** | Web App Manifest, service worker, VAPID Web Push |
 | **Reports** | jsPDF and SheetJS for monthly PDF reports and Excel audit export |
-| **Quality** | 233 automated unit tests and a clean TypeScript check |
+| **Quality** | 302 automated unit tests and a clean TypeScript check |
 | **Deployment** | Vercel |
 
 ---
 
 ## Scope & Engineering Discipline
 
-**Honest scope boundary:** Personal Progress Tracker focuses on personal activity tracking, goal progress, daily rituals, focus sessions, and weekly reflection. The Gemini assistant is visible as a friendly Coming Soon state in the live interface and is not active yet, while its global kill switch and daily quota controls are already wired on the server.
+**Honest scope boundary:** Personal Progress Tracker focuses on personal activity tracking, goal progress, personal challenges, daily rituals, timeboxing, focus sessions, and weekly reflection. The Gemini assistant is visible as a friendly Coming Soon state in the live interface and is not active yet, while its global kill switch and daily quota controls are already wired on the server.
 
 **Engineering discipline:**
 
-- **Test-backed development:** 233 of 233 automated unit tests verify daily rituals, goal rings, keyboard shortcuts, Quick Add, auth screen privacy, password fields, admin quotas and kill switch, gamification, focus room, weekly edition, share card rendering, localization, notifications, PWA install, and server security
+- **Test-backed development:** 302 of 302 automated unit tests verify personal challenges and share card rendering, rest days, hourly timeboxing, unscheduled inbox and Focus Now, JSON backup and restore, local-first sync, daily rituals, goal rings, keyboard shortcuts, Quick Add, auth screen privacy, password fields, admin quotas and kill switch, gamification, focus room, weekly edition, localization, notifications, PWA install, and server security
 - **Bilingual parity:** Persian (RTL) and English (LTR) share the same feature set and are checked by parity tests, including shortcut behavior on a Persian keyboard layout
 - **Offline-first comfort:** a local cache and a service worker keep the workspace usable across reloads, and Focus Room soundscapes are synthesized offline
 - **Privacy-minded delivery:** one-click Demo Mode keeps all sample data local, the sign-in screen never exposes user accounts, and the raw admin API key never reaches the browser
@@ -292,7 +347,7 @@ flowchart LR
 
 - **AI Coach Activation:** enable the Gemini assistant in the interface once a server key is configured (currently marked Coming Soon)
 - **Deeper Insights:** richer trend comparisons and printable period summaries
-- **Habit Experiments:** guided routines and gentle reminders for building new rhythms
+- **Challenge Packs:** more guided challenge templates and seasonal challenge collections
 - **Widgets and Companion Surfaces:** optional quick logging surfaces outside the app (planned)
 - **Ecosystem Bridges:** optional calendar and desktop bridges (planned)
 
