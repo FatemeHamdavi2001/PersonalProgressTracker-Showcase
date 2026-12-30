@@ -26,7 +26,7 @@ A bilingual, installable PWA for daily activity tracking, goal progress, daily r
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img alt="Firebase Auth and Firestore" src="https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=181512" />
   <img alt="Installable PWA" src="https://img.shields.io/badge/PWA-Installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
-  <img alt="302 of 302 automated tests passing" src="https://img.shields.io/badge/Automated%20Tests-302%20of%20302%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
+  <img alt="351 of 351 automated tests passing" src="https://img.shields.io/badge/Automated%20Tests-351%20of%20351%20Passing-1BC4B8?style=for-the-badge&logo=checkmarx&logoColor=white" />
   <img alt="Private Source" src="https://img.shields.io/badge/Source-Private-6e7781?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
@@ -42,9 +42,9 @@ A bilingual, installable PWA for daily activity tracking, goal progress, daily r
 
 ## Overview
 
-**Personal Progress Tracker** (titled **You Can Do it** inside the app) is a bilingual, installable progressive web app that turns daily effort into a clear and calm record. The December 2026 release rebuilds the workspace as a seven-part multi-view studio inspired by the calm craft of Things 3, Linear, Amie, and Sunsama: Today, Overview, Streaks & Badges, Goals, Activities, Insights, and the fullscreen Focus Room. Each view opens on its own, so nothing important is buried under an endless scroll. The latest release adds Personal Challenges with PNG share cards, calm Rest Days inside the consistency heatmap, an hourly timeboxing grid, local-first daily ritual sync with JSON backup and restore, an unscheduled task inbox with one-tap Focus Now, and a mobile heatmap polish pass.
+**Personal Progress Tracker** (titled **You Can Do it** inside the app) is a bilingual, installable progressive web app that turns daily effort into a clear and calm record. The December 2026 release rebuilds the workspace as a seven-part multi-view studio inspired by the calm craft of Things 3, Linear, Amie, and Sunsama: Today, Overview, Streaks & Badges, Goals, Activities, Insights, and the fullscreen Focus Room. Each view opens on its own, so nothing important is buried under an endless scroll. The latest release (`6a09958`) adds eight curated themes inside a collapsible Profile accordion, an interactive starter checklist and two-tab Quick Guide, sub-hour goals, a Jalali goal calendar for both start and deadline days, a local-first daily checklist with date, priority and duration, self-hosted Vazirmatn Persian typography that keeps every ZWNJ crisp, a calm auth loading splash, and natural time-of-day Persian greetings. Earlier releases added Personal Challenges with PNG share cards, calm Rest Days inside the consistency heatmap, an hourly timeboxing grid, local-first daily ritual sync with JSON backup and restore, an unscheduled task inbox with one-tap Focus Now, and a mobile heatmap polish pass.
 
-A Daily Ritual anchors the day with Plan Today and Daily Shutdown, including one-tap rollover of unfinished priorities to tomorrow. Goals and priorities display circular progress rings, and the Goals view pairs them with a deadline calendar. A floating Quick Add button opens an instant composer, Linear-style keyboard shortcuts cover the whole workspace, seamless frameless empty states keep quiet days beautiful, and a subtle architectural grid with paper grain adds depth without noise. Four signature editorial themes and a bespoke basalt and brushed gold compass identity give the product an editorial character that feels personal rather than generic.
+A Daily Ritual anchors the day with Plan Today and Daily Shutdown, including one-tap rollover of unfinished priorities to tomorrow. Goals and priorities display circular progress rings, and the Goals view pairs them with a Jalali goal calendar that marks both start days and deadlines. A floating Quick Add button opens an instant composer, Linear-style keyboard shortcuts cover the whole workspace, seamless frameless empty states keep quiet days beautiful, and a subtle architectural grid with paper grain adds depth without noise. Eight curated editorial themes, four dark and four light and folded into a collapsible accordion in the Profile Appearance tab, alongside a bespoke basalt and brushed gold compass identity give the product an editorial character that feels personal rather than generic.
 
 The live product runs at [personal-progress-tracker-nu.vercel.app](https://personal-progress-tracker-nu.vercel.app/). Source: private repository (source code kept private). This repository is the bilingual showcase of the finished product: interface, design language, capabilities, and engineering discipline.
 
@@ -52,7 +52,46 @@ The live product runs at [personal-progress-tracker-nu.vercel.app](https://perso
 
 ## New in the Latest Release
 
-The latest release (`c9bc46c`) brings a complete personal challenge system, calm rest days that protect a streak, an hourly timeboxing grid, local-first daily ritual sync with JSON backup and restore, an unscheduled task inbox with one-tap Focus Now, and a mobile heatmap polish pass. The automated suite now stands at 302 of 302 passing tests.
+The latest release (`6a09958`, service worker cache `ppt-static-v19`) polishes personalization, onboarding, goal planning and Persian typography, and the automated suite now stands at 351 of 351 passing tests.
+
+### Eight Curated Themes and a Collapsible Accordion
+
+The theme registry grows from four to eight balanced themes, four dark and four light: Espresso Studio (default), Forest Night, Obsidian Slate, Burgundy Lounge, Linen Paper, Slate Editorial, Warm Alabaster, and Nordic Mist. The full palette table lives in the themes section below.
+
+| Detail | Behavior |
+|---|---|
+| **Collapsible theme accordion** | The Profile Appearance tab now shows one calm row with the active swatch and theme name; tapping it unfolds the full picker grouped into Dark and Light sections |
+| **Keyboard and focus care** | The accordion trigger exposes `aria-expanded`, closes with `Escape`, and returns focus to the trigger after a keyboard selection |
+| **Instant application** | A choice applies immediately across dashboard, modals, login screen, Focus Room, Weekly Edition, share card palettes, and the PWA status bar color |
+| **Command palette** | Every theme is reachable from `Ctrl+K` by name in both languages |
+
+### Calm Starter Checklist and Two-Tab Quick Guide
+
+| Feature | Details |
+|---|---|
+| **Interactive starter checklist** | A slim editorial card on Today for brand new accounts with three gentle steps: add a first priority or goal, try a short Focus Room session, and start a 7-day challenge |
+| **Self-completing progress** | Steps are checked automatically as the matching action happens, can be ticked manually, persist per user under `ppt-onboarding-<scope>`, and dismiss with one tap |
+| **Never intrusive** | The card never opens on its own, stays out of the way once all three steps are done or dismissed, and is hidden in demo mode |
+| **Two-tab help modal** | Pressing `?` opens a single modal with Quick Guide and Keyboard shortcuts tabs; the Quick Guide covers Today and Timebox, Focus Room, Streaks and Challenges, and JSON Backup and offline use |
+| **Show checklist again** | The Quick Guide offers a one-tap "Show starter checklist again" action for anyone who wants the checklist back |
+
+### Goals, Daily Checklist and Persian Typography
+
+| Feature | Details |
+|---|---|
+| **Sub-hour goals** | Goals can be measured in minutes or hours with 15, 20, 30, and 45 minute quick presets; a 20 minute goal reads "20 min" instead of rounding down to "0 h" |
+| **Goal start and deadline calendar** | The Jalali goal calendar marks both goal start days (emerald) and deadline days (amber) with distinct dots, a legend, and a grouped day list that jumps to the matching goal |
+| **Local-first daily checklist** | Checklist items now carry a Tehran date, a low, medium, or high priority, and an optional duration with 15, 20, 30, and 45 minute chips |
+| **Edit, move, and sync** | Items can be edited inline, moved to tomorrow with one tap, and stay local-first in localStorage before syncing to Firestore, with unsynced local edits always winning |
+| **Self-hosted Vazirmatn** | Vazirmatn is self-hosted as local woff2 files, together with Inter, JetBrains Mono, and Playfair Display, so Persian shaping and ZWNJ half-spaces stay crisp without a third-party font request |
+| **Natural Persian greetings** | Time-of-day greetings now read naturally in Persian (صبح بخیر، ظهر بخیر، عصر بخیر، شب بخیر، بامداد بخیر), with late night distinct from night |
+| **Calm auth loading splash** | While the stored session is restoring, a quiet splash shows the emblem, the app title, a gold progress hairline, and a short note, with a soft 4 second timeout so no visitor can hang |
+
+---
+
+## Challenges, Rest Days, Timeboxing and Backup
+
+The previous release (`c9bc46c`) brought a complete personal challenge system, calm rest days that protect a streak, an hourly timeboxing grid, local-first daily ritual sync with JSON backup and restore, an unscheduled task inbox with one-tap Focus Now, and a mobile heatmap polish pass.
 
 <table align="center">
   <tr>
@@ -64,7 +103,7 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
   </tr>
   <tr>
     <td align="center"><img src="assets/screenshots/profile-backup.webp" alt="JSON backup and restore tab inside the Profile panel" width="410" /><br/><sub><b>JSON Backup and Restore</b> · profile tab with preview before restore</sub></td>
-    <td align="center"><img src="assets/screenshots/challenge-share-card.webp" alt="Challenge PNG share card at 1080 by 1350 drawn with Canvas 2D" width="230" /><br/><sub><b>Challenge share card</b> · 1080 × 1350 PNG with four palettes and RTL or LTR layout</sub></td>
+    <td align="center"><img src="assets/screenshots/challenge-share-card.webp" alt="Challenge PNG share card at 1080 by 1350 drawn with Canvas 2D" width="230" /><br/><sub><b>Challenge share card</b> · 1080 × 1350 PNG with eight palettes and RTL or LTR layout</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/screenshots/mobile-heatmap-rest-day.webp" alt="Mobile consistency heatmap with centered grid, a calm rest day marker and stacked stat cards" width="190" /><br/><sub><b>Rest days and mobile heatmap</b> · calm rest days with stacked stat cards</sub></td>
@@ -80,7 +119,7 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
 | **Custom challenges** | Create a challenge with its own title, short note, and 7, 14, or 21 day duration, up to 24 challenges in the list |
 | **Progress ring and day grid** | A circular progress ring, a live `x of y days` counter, and a clickable day grid for marking or unmarking each day inside the challenge window |
 | **Edit and delete** | Rename a challenge or update its note inline, and remove it with a calm confirmation step |
-| **Challenge PNG share card** | A pure Canvas 2D card at 1080 × 1350 with RTL and LTR layout, four theme palettes, progress ring, day grid, and one-tap PNG download |
+| **Challenge PNG share card** | A pure Canvas 2D card at 1080 × 1350 with RTL and LTR layout, eight theme palettes, progress ring, day grid, and one-tap PNG download |
 | **Rest days (streak freeze)** | Up to two calm rest days per month inside the consistency heatmap; a rest day preserves the active streak without inflating active days or XP, and a recent rest day can be removed |
 | **Hourly timeboxing grid** | An Amie-inspired day grid from 06:00 to 23:00 with a live current-time line, up to 12 blocks, 15, 30, 45, 60, or 90 minute durations, overlap protection, and optional links to priorities and goals |
 | **Mobile heatmap polish** | The 112-day grid stays dead-center on small screens, the gold Today ring is never clipped, and the stat cards stack vertically with full labels in both Persian and English |
@@ -140,17 +179,22 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
 |---|---|
 | **Multi-View Workspace** | Seven calm surfaces: Today, Overview, Streaks & Badges, Goals, Activities, Insights, and the fullscreen Focus Room, each loaded on its own with no endless scrolling |
 | **Daily Ritual** | Plan Today picks up to three priorities from active goals; Daily Shutdown reviews the day, takes a short note, and rolls unfinished priorities over to tomorrow |
-| **Circular Goal Rings** | Animated SVG progress rings on today's priorities and goal cards, paired with a Jalali deadline calendar on the Goals view |
-| **Quick Add Composer** | A floating accent button opens a Things 3-style composer for an activity with 15, 25, 45, or 60 minute presets or a brand new goal |
-| **Keyboard Shortcuts** | Linear-style two-key chords (`G` then `T O S G A I F`), single keys (`C`, `P`, `R`, `?`), a calm cheat sheet modal, and the `Ctrl+K` command palette |
-| **Four Signature Themes** | Espresso Studio (default), Linen Paper, Slate Editorial, and Forest Night, tucked inside the Profile Appearance tab and applied instantly everywhere |
+| **Circular Goal Rings** | Animated SVG progress rings on today's priorities and goal cards, paired with a Jalali goal calendar on the Goals view that marks both start days and deadlines |
+| **Starter Checklist and Quick Guide** | An interactive three-step starter checklist on Today for new accounts and a two-tab help modal opened with `?`, holding the Quick Guide and the Keyboard shortcuts cheat sheet |
+| **Local-First Daily Checklist** | Checklist items with a Tehran date, low, medium, or high priority, and optional duration; inline edit, move to tomorrow, and Firestore sync where local edits win |
+| **Sub-Hour Goals** | Goal targets in minutes or hours with 15, 20, 30, and 45 minute presets, so a 20 minute goal reads "20 min" instead of "0 h" |
+| **Persian Typography and Greetings** | Self-hosted Vazirmatn, Inter, JetBrains Mono, and Playfair Display that keep ZWNJ half-spaces crisp, plus natural time-of-day Persian greetings |
+| **Calm Auth Splash** | A quiet emblem splash with a gold hairline while the stored session restores, with a soft 4 second timeout so no visitor can hang |
+| **Quick Add Composer** | A floating accent button opens a Things 3-style composer for an activity with 15, 25, 45, or 60 minute presets or a brand new goal with hour, minute, or day targets and 15, 20, 30, and 45 minute presets for sub-hour goals |
+| **Keyboard Shortcuts** | Linear-style two-key chords (`G` then `T O S G A I F`), single keys (`C`, `P`, `R`, `?`), a calm two-tab help modal with Quick Guide and Keyboard shortcuts, and the `Ctrl+K` command palette |
+| **Eight Curated Themes** | Espresso Studio (default), Forest Night, Obsidian Slate, Burgundy Lounge, Linen Paper, Slate Editorial, Warm Alabaster, and Nordic Mist, four dark and four light, tucked inside a collapsible accordion in the Profile Appearance tab and applied instantly everywhere |
 | **Seamless Empty States** | A frameless coffee cup etching on quiet days and a subtle architectural grid with paper grain behind the workspace |
 | **Clean Auth and Privacy** | Google Sign-In plus email and password with a monoline show/hide eye toggle, no public user listing, and an instant live demo on the web |
 | **Focus Room** | Fullscreen gold dial timer with session lengths, a session goal, and offline Web Audio ambient sounds: Rain, Fireplace, and Brown Noise |
 | **Weekly Edition** | A magazine-style weekly report with sessions, deep hours, goals touched, weekly cadence chart, highlight of the week, and a note for next week |
 | **Shareable PNG Card** | A 1080 × 1350 collection card drawn with Canvas 2D, ready to copy or download with avatar, streak, heatmap, and badges |
 | **Achievement Cabinet** | Eight matte ceramic and gold badges up to 90-Day Mastery with `×N` repeat counters, plus 30 editorial profession avatars and 4 classic wax seal medallions |
-| **Installable PWA and Web Push** | Home screen install, service worker app shell, local timer alerts, and VAPID Web Push streak reminders |
+| **Installable PWA and Web Push** | Home screen install, service worker app shell with static asset caching (`ppt-static-v19`), local timer alerts, and VAPID Web Push streak reminders |
 | **Native Mobile Shell** | One-row top bar, five-tab bottom navigation (Today, Focus, Tasks, Goals, Profile), and a grouped drawer for tools and themes |
 | **Bilingual and Zero-VPN** | Full Persian (RTL) and English (LTR) experience with Jalali dates, and a same-origin Firebase proxy that needs no VPN |
 | **Personal Challenges** | 7, 14 and 21 day challenges with three quick start templates, a custom challenge creator, progress rings, a clickable day grid, edit and delete, and a 1080 × 1350 PNG share card |
@@ -158,7 +202,7 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
 | **Hourly Timeboxing Grid** | A 06:00 to 23:00 day planner with a live current-time line, 15 to 90 minute blocks, and optional links to priorities and goals |
 | **Local-First Sync and JSON Backup** | Daily rituals and timebox blocks sync to owner-only Firestore documents, and a Profile backup tab exports or restores the full workspace as a versioned JSON file |
 | **Unscheduled Inbox and Focus Now** | A task inbox for unscheduled work with estimated durations, one-tap Focus Now into the Focus Room, and one-tap scheduling into the timebox grid |
-| **Verified Reliability** | 302 of 302 automated unit tests passing across challenges, rest days, timeboxing, inbox, backup and sync, rituals, rings, shortcuts, quick add, auth privacy, admin quotas, gamification, localization, notifications, PWA, and security |
+| **Verified Reliability** | 351 of 351 automated unit tests passing across challenges, rest days, timeboxing, inbox, backup and sync, rituals, rings, sub-hour goals, goal calendar, shortcuts, quick add, themes and the accordion picker, starter checklist, quick guide, daily checklist, Persian text and ZWNJ, auth splash, auth privacy, admin quotas, gamification, localization, notifications, PWA, and security |
 
 ---
 
@@ -166,11 +210,11 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
 
 | View | What it holds |
 |---|---|
-| **Today** | Editorial greeting, minutes today, current streak, level, the Daily Ritual bar, the hourly timeboxing grid with a live current-time line, the unscheduled task inbox with Focus Now, today's priorities with circular progress rings, quick actions, and the frameless empty state on quiet days |
+| **Today** | Natural time-of-day greeting, minutes today, current streak, level, the calm starter checklist for new accounts, the Daily Ritual bar, the hourly timeboxing grid with a live current-time line, the unscheduled task inbox with Focus Now, today's priorities with circular progress rings, quick actions, and the frameless empty state on quiet days |
 | **Overview** | A single calm progress summary that answers how the week and the month are going at a glance |
 | **Streaks & Badges** | The 112-day consistency heatmap with calm rest days, current and best streak, level progress ring, XP, the eight-badge cabinet, and the Personal Challenges panel with its day grid and PNG share card |
-| **Goals** | Filter tabs by time status and tier, a stats strip, the deadline calendar, goal cards with circular rings, progress totals, colors, categories, and subtasks |
-| **Activities** | Fast activity logging with duration, date, category, and goal link, the searchable history, and the daily checklist |
+| **Goals** | Filter tabs by time status and tier, a stats strip, the Jalali calendar marking goal start days and deadlines, goal cards with circular rings and sub-hour or multi-hour targets, progress totals, colors, categories, and subtasks |
+| **Activities** | Fast activity logging with duration, date, category, and goal link, the searchable history, and the local-first daily checklist with date, priority, and duration |
 | **Insights** | The magazine-style Weekly Edition with charts and a printable monthly PDF report, next to the Jalali monthly calendar |
 | **Focus Room** | A fullscreen distraction-free timer with the gold dial, calibrated tick marks, session goal, and offline ambient soundscapes |
 
@@ -185,7 +229,8 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
 | **Daily Shutdown** | Today's logged minutes, finished priorities, current and best streak, an optional one-line note, the list of unfinished priorities, and two actions: Move unfinished to tomorrow and Close today |
 | **Rollover** | Unfinished priorities roll over to tomorrow with merging and the three-priority cap, stored per user and per day on the device |
 | **Circular rings** | Pure SVG rings with rounded line caps, accent color, and reduced-motion aware animation, shared by today's priorities, goal cards, and the Plan Today picker |
-| **Deadline calendar** | A Jalali month calendar on Goals that marks goal deadlines with color dots, lists deadlines in day order, and jumps to the matching goal |
+| **Goal calendar** | A Jalali month calendar on Goals that marks goal start days in emerald and deadline days in amber with distinct dots, a legend, a grouped day list, and a jump to the matching goal |
+| **Sub-hour goals** | Goal targets can be entered in minutes or hours with 15, 20, 30, and 45 minute presets; anything under an hour is shown in whole minutes and progress reads like `20 min of 20 min` |
 
 ---
 
@@ -203,32 +248,38 @@ The latest release (`c9bc46c`) brings a complete personal challenge system, calm
 | `C` | Open Quick Add |
 | `P` | Open Plan Today |
 | `R` | Open Daily Shutdown |
-| `?` | Open the keyboard shortcuts cheat sheet |
+| `?` | Open the two-tab Quick Guide and keyboard shortcuts modal |
 | `Ctrl+K` or `Cmd+K` | Open the command palette |
 
 Two-key chords accept the second key within a short window of 900 ms. Shortcuts pause while typing in fields, while a modal is open, and during text composition, and they follow physical key codes so they also work on a Persian keyboard layout.
+
+Pressing `?` opens one calm modal with two tabs: a Quick Guide that explains Today and Timebox, Focus Room, Streaks and Challenges, and JSON Backup with offline use, and the Keyboard shortcuts cheat sheet. The Quick Guide also offers a one-tap "Show starter checklist again" action for the new-account checklist.
 
 | Quick Add | Details |
 |---|---|
 | **Floating button** | A round accent `+` button that sits above the chat button on desktop and above the five-tab bar on mobile without overlapping either |
 | **Quick activity tab** | Title, 15, 25, 45, or 60 minute presets (25 default), optional goal link, and Enter to save from any field |
-| **New goal tab** | Title, hour or day target, daily focus hours for day goals, optional category, and Enter to save |
+| **New goal tab** | Title, hour, minute, or day target with 15, 20, 30, and 45 minute quick presets for sub-hour goals, daily focus hours for day goals, optional category, and Enter to save |
 | **Feedback** | Focus lands on the title automatically, Esc and backdrop close the panel, validation is calm, and a small toast confirms the save |
-| **Cheat sheet** | A calm modal with monospace key caps, split into Navigate and Actions, opened with `?` and closed with Esc |
-| **Command palette** | `Ctrl+K` fuzzy search across views and actions, now including Quick Add and Keyboard shortcuts commands |
+| **Help modal** | A calm two-tab modal with the Quick Guide and monospace key caps split into Navigate and Actions, opened with `?` and closed with Esc |
+| **Command palette** | `Ctrl+K` fuzzy search across views and actions, now including Quick Add, the Quick Guide, and all eight themes |
 
 ---
 
-## Four Signature Editorial Themes
+## Eight Curated Editorial Themes
 
-| Theme | Mood |
-|---|---|
-| **Espresso Studio** (default) | Dark roast and matte gold |
-| **Linen Paper** | Warm paper and quiet olive |
-| **Slate Editorial** | Clean slate and petroleum blue |
-| **Forest Night** | Deep green and soft emerald |
+| Theme | Polarity | Mood |
+|---|---|---|
+| **Espresso Studio** (default) | Dark | Dark roast and matte gold |
+| **Forest Night** | Dark | Deep green and soft emerald |
+| **Obsidian Slate** | Dark | Cool graphite and brushed silver |
+| **Burgundy Lounge** | Dark | Deep plum espresso and muted rose-brass |
+| **Linen Paper** | Light | Warm paper and quiet olive |
+| **Slate Editorial** | Light | Clean slate and petroleum blue |
+| **Warm Alabaster** | Light | Ivory sandstone and soft terracotta |
+| **Nordic Mist** | Light | Cool dove-gray and muted sage |
 
-The theme picker lives inside the Profile Appearance tab and applies instantly across the dashboard, modals, login screen, Focus Room, Weekly Edition, share card palettes, and the PWA status bar color.
+The theme picker lives inside the Profile Appearance tab as a collapsible accordion: one quiet row shows the active swatch and name, and tapping it unfolds the picker grouped into Dark and Light sections, closes with Esc, and returns focus to the trigger after a keyboard choice. A selected theme applies instantly across the dashboard, modals, login screen, Focus Room, Weekly Edition, share card palettes, and the PWA status bar color.
 
 ---
 
@@ -239,15 +290,19 @@ The theme picker lives inside the Profile Appearance tab and applies instantly a
 | **Art Direction** | Carved basalt and brushed gold compass logo, matte ceramic and gold badges, etched editorial typography, and a zero-emoji visual language |
 | **Texture and Depth** | A subtle architectural grid and paper grain behind the workspace, a quiet single-row desktop header, and zero clutter in the top bar |
 | **Frameless Empty States** | Coffee cup etchings rendered seamlessly without a frame or border on empty Today and Goals surfaces |
-| **Today** | Editorial greeting, minutes today, current streak, level and XP, the Daily Ritual bar, priorities with rings, quick actions, and the Quick Add button |
+| **Starter Checklist** | A slim editorial card on Today for brand new accounts with three gentle steps, automatic completion as the matching action happens, manual ticks, per-user persistence, and a one-tap dismiss; it never opens on its own |
+| **Daily Checklist** | Local-first checklist with a Tehran date, low, medium, or high priority, and optional duration with 15, 20, 30, and 45 minute chips; inline edit, move to tomorrow, and Firestore sync where unsynced local edits win |
+| **Today** | Natural time-of-day greeting, minutes today, current streak, level and XP, the starter checklist for new accounts, the Daily Ritual bar, priorities with rings, quick actions, and the Quick Add button |
 | **Focus Room** | Fullscreen dial ring with calibrated tick marks, 15, 25, 45, or 60 minute sessions, optional session goal, and three offline ambient soundscapes with volume control |
 | **Weekly Edition** | Sessions, deep hours, goals touched, comparison with the previous week, weekly cadence bar chart, highlight of the week, personal note, summary copy, and monthly PDF |
-| **Shareable PNG Card** | Canvas 2D cards at 1080 × 1350 for the full profile and for any personal challenge, with RTL and LTR layout, four theme palettes, copyable caption where relevant, and PNG download |
+| **Shareable PNG Card** | Canvas 2D cards at 1080 × 1350 for the full profile and for any personal challenge, with RTL and LTR layout, eight theme palettes, copyable caption where relevant, and PNG download |
 | **Command Palette** | `Ctrl+K` or `Cmd+K` fuzzy search across views and actions, ranked direct matches, arrow key navigation, and quick ways to start the Focus Room or export a card |
 | **Native Mobile Shell** | Single-row top bar, five-tab bottom navigation, grouped drawer, floating Quick Add button, a dead-center heatmap with an unclipped Today ring, stacked stat cards with zero truncation, and complete Persian and English localization with RTL and LTR support |
 | **Notifications** | Local browser alerts for Focus Room timer completion, real VAPID Web Push streak reminders, a daily scheduled delivery, and profile notification settings |
 | **Bilingual Calendar** | Persian Jalali calendar widgets, date picker, Tehran clock, monthly calendar, and English equivalents |
-| **Demo Mode** | One-click web demo isolated under local keys, with sample goals, activities, checklist items, streaks, and all four themes; never touches a real account |
+| **Demo Mode** | One-click web demo isolated under local keys, with sample goals, activities, checklist items, streaks, and all eight themes; never touches a real account |
+| **Auth Splash** | While the stored session restores, a quiet splash shows the emblem, the app title, a gold progress hairline, and a short note in both languages, with a soft 4 second timeout |
+| **Persian Typography and Greetings** | Self-hosted Vazirmatn, Inter, JetBrains Mono, and Playfair Display as local woff2 files, ZWNJ preserved through display, storage, and backup, and natural time-of-day Persian greetings (صبح بخیر، ظهر بخیر، عصر بخیر، شب بخیر، بامداد بخیر) |
 
 ---
 
@@ -274,8 +329,8 @@ Repeatable badges show a `×N` counter each time their milestone is earned again
 
 | Area | Details |
 |---|---|
-| **Sign-in** | Google Sign-In plus email and password for sign in and sign up, with a monoline eye toggle to show or hide every password field, including password change |
-| **No public user listing** | The sign-in screen opens with empty fields and never lists usernames, avatars, or accounts; loading copy stays calm and human in both languages |
+| **Sign-in** | Google Sign-In plus email and password for sign in and sign up, with a monoline eye toggle to show or hide every password field, including password change; a calm emblem splash covers the moment while a stored session is restoring |
+| **No public user listing** | The sign-in screen opens with empty fields and never lists usernames, avatars, or accounts; loading copy stays calm and human in both languages, and the dashboard greets each person with a natural time-of-day Persian greeting |
 | **Live demo** | One-click Try Live Demo on the web, isolated under local keys with its own sample goals, activities, checklist, streaks, and themes; hidden from future app builds by a build flag |
 | **API key management** | Admins save the assistant API key through the Firebase Admin SDK with server-side authorization; the raw key is never returned to the browser |
 | **Global AI kill switch** | A single admin switch disables the assistant for every user instantly, together with a default daily message quota |
@@ -289,7 +344,7 @@ Repeatable badges show a `×N` counter each time their milestone is earned again
 
 | Capability | Details |
 |---|---|
-| **Installable PWA** | Web app manifest, custom standard and maskable icons, a service worker app shell with static asset caching, and an elegant install prompt with an illustrated guide |
+| **Installable PWA** | Web app manifest, custom standard and maskable icons, a service worker app shell with static asset caching (`ppt-static-v19`) that also caches the self-hosted woff2 fonts, and an elegant install prompt with an illustrated guide |
 | **Local alerts** | Focus Room timer completion alerts delivered through the service worker so they arrive reliably on Android |
 | **Real Web Push** | VAPID Web Push streak reminders with a daily scheduled delivery at 21:00 Tehran time and a notification settings tab in Profile |
 | **Offline focus audio** | Rain, Fireplace, and Brown Noise are synthesized offline with the Web Audio API and a volume control; no audio file is downloaded |
@@ -324,7 +379,8 @@ flowchart LR
 | **Auth and Data** | Firebase Authentication and Firestore with a local cache |
 | **PWA and Push** | Web App Manifest, service worker, VAPID Web Push |
 | **Reports** | jsPDF and SheetJS for monthly PDF reports and Excel audit export |
-| **Quality** | 302 automated unit tests and a clean TypeScript check |
+| **Quality** | 351 automated unit tests and a clean TypeScript check |
+| **Typography** | Self-hosted Vazirmatn, Inter, JetBrains Mono, and Playfair Display as local woff2 files |
 | **Deployment** | Vercel |
 
 ---
@@ -335,11 +391,11 @@ flowchart LR
 
 **Engineering discipline:**
 
-- **Test-backed development:** 302 of 302 automated unit tests verify personal challenges and share card rendering, rest days, hourly timeboxing, unscheduled inbox and Focus Now, JSON backup and restore, local-first sync, daily rituals, goal rings, keyboard shortcuts, Quick Add, auth screen privacy, password fields, admin quotas and kill switch, gamification, focus room, weekly edition, localization, notifications, PWA install, and server security
+- **Test-backed development:** 351 of 351 automated unit tests verify personal challenges and share card rendering, rest days, hourly timeboxing, unscheduled inbox and Focus Now, JSON backup and restore, local-first sync, daily rituals, goal rings, sub-hour goals, the goal start and deadline calendar, keyboard shortcuts, Quick Add, themes and the collapsible picker, the starter checklist, the Quick Guide, the local-first daily checklist, Persian text and ZWNJ preservation, the auth splash gate, auth screen privacy, password fields, admin quotas and kill switch, gamification, focus room, weekly edition, localization, notifications, PWA install, and server security
 - **Bilingual parity:** Persian (RTL) and English (LTR) share the same feature set and are checked by parity tests, including shortcut behavior on a Persian keyboard layout
 - **Offline-first comfort:** a local cache and a service worker keep the workspace usable across reloads, and Focus Room soundscapes are synthesized offline
 - **Privacy-minded delivery:** one-click Demo Mode keeps all sample data local, the sign-in screen never exposes user accounts, and the raw admin API key never reaches the browser
-- **Verified design system:** a zero-emoji art direction, four crafted themes, reduced-motion support, and a shared ring and modal language keep the interface calm and consistent
+- **Verified design system:** a zero-emoji art direction, eight curated themes (four dark, four light) behind a collapsible accordion, reduced-motion support, and a shared ring and modal language keep the interface calm and consistent
 
 ---
 
